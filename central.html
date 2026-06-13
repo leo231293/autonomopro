@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central de Feedbacks - AutônomoPro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Autônomo<span>Pro</span></a>
+        <ul class="nav-links" id="menu">
+            <li><a href="index.html">Voltar ao site</a></li>
+        </ul>
+        <button id="btn-mobile" aria-label="Abrir menu"
+                aria-haspopup="true" aria-controls="menu"
+                aria-expanded="false">
+            <span id="hamburger"></span>
+        </button>
+    </header>
+
+   <!-- CENTRAL -->
+<section class="central">
+    <div class="central-header">
+        <p class="section-tag">Área restrita</p>
+        <h1 class="central-title">Central de Feedbacks</h1>
+        <p class="central-desc">Gerencie os comentários recebidos. Aprove para publicar ou rejeite para excluir.</p>
+    </div>
+
+    <div class="central-stats" id="central-stats">
+        <div class="stat-card">
+            <span class="stat-numero" id="total-pendentes">0</span>
+            <span class="stat-label">Pendentes</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-numero" id="total-aprovados">0</span>
+            <span class="stat-label">Aprovados</span>
+        </div>
+        <div class="stat-card">
+            <span class="stat-numero" id="total-whats">0</span>
+            <span class="stat-label">Cliques WhatsApp</span>
+        </div>
+    </div>
+
+    <!-- FILTROS -->
+    <div class="central-filtros">
+        <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
+        <button class="filtro-btn" data-filtro="Manutenção Geral">Manutenção</button>
+        <button class="filtro-btn" data-filtro="Elétrica">Elétrica</button>
+        <button class="filtro-btn" data-filtro="Hidráulica">Hidráulica</button>
+        <button class="filtro-btn" data-filtro="Pintura">Pintura</button>
+    </div>
+
+    <div class="central-lista" id="central-lista">
+        <p class="central-vazio">Nenhum feedback pendente.</p>
+    </div>
+</section>
+
+    <!-- FILTROS -->
+<div class="central-filtros">
+    <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
+    <button class="filtro-btn" data-filtro="Manutenção Geral">Manutenção</button>
+    <button class="filtro-btn" data-filtro="Elétrica">Elétrica</button>
+    <button class="filtro-btn" data-filtro="Hidráulica">Hidráulica</button>
+    <button class="filtro-btn" data-filtro="Pintura">Pintura</button>
+</div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 AutônomoPro. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="central.js"></script>
+</body>
+</html>

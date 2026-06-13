@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendar Visita - AutônomoPro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="index.html" class="logo">Autônomo<span>Pro</span></a>
+        <ul class="nav-links" id="menu">
+            <li><a href="index.html#servicos">Serviços</a></li>
+            <li><a href="index.html#sobre">Sobre</a></li>
+            <li><a href="index.html#depoimentos">Depoimentos</a></li>
+            <li><a href="agendamento.html" class="active">Agendar</a></li>
+        </ul>
+        <button id="btn-mobile" aria-label="Abrir menu"
+                aria-haspopup="true" aria-controls="menu"
+                aria-expanded="false">
+            <span id="hamburger"></span>
+        </button>
+    </header>
+
+    <!-- FORMULÁRIO -->
+    <section class="agendamento">
+        <div class="agendamento-header">
+            <p class="section-tag">Solicite uma visita</p>
+            <h1 class="agendamento-title">Agende seu atendimento</h1>
+            <p class="agendamento-desc">Preencha o formulário e entraremos em contato em até 24 horas.</p>
+        </div>
+
+        <form class="agendamento-form" id="agendamento-form">
+            <div class="agendamento-sucesso" id="agendamento-sucesso">
+    <p>✓ Solicitação enviada! Você será redirecionado para o WhatsApp.</p>
+</div>
+
+            <!-- DADOS PESSOAIS -->
+            <div class="form-grupo">
+                <h3 class="form-grupo-titulo">Dados Pessoais</h3>
+                <div class="form-grid">
+                    <div class="form-campo">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" placeholder="Seu nome completo" required>
+                    </div>
+                    <div class="form-campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" placeholder="(00) 00000-0000" required>
+                    </div>
+                    <div class="form-campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" placeholder="seu@email.com">
+                    </div>
+                </div>
+            </div>
+
+            <!-- SOBRE O SERVIÇO -->
+            <div class="form-grupo">
+                <h3 class="form-grupo-titulo">Sobre o Serviço</h3>
+                <div class="form-grid">
+                    <div class="form-campo">
+                        <label for="servico">Tipo de serviço</label>
+                        <select id="servico" required>
+                            <option value="">Selecione...</option>
+                            <option value="Manutenção Geral">Manutenção Geral</option>
+                            <option value="Elétrica">Elétrica</option>
+                            <option value="Hidráulica">Hidráulica</option>
+                            <option value="Pintura">Pintura</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-campo">
+                        <label for="urgencia">Urgência</label>
+                        <select id="urgencia" required>
+                            <option value="">Selecione...</option>
+                            <option value="Normal">Normal</option>
+                            <option value="Urgente">Urgente</option>
+                            <option value="Emergência">Emergência</option>
+                        </select>
+                    </div>
+                    <div class="form-campo form-campo--full">
+                        <label for="descricao">Descrição do problema</label>
+                        <textarea id="descricao" rows="3" placeholder="Descreva o que precisa ser feito..." required></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SOBRE A VISITA -->
+            <div class="form-grupo">
+                <h3 class="form-grupo-titulo">Sobre a Visita</h3>
+                <div class="form-grid">
+                    <div class="form-campo">
+                        <label for="data">Data preferida</label>
+                        <input type="date" id="data" required>
+                    </div>
+                    <div class="form-campo">
+                        <label for="periodo">Período</label>
+                        <select id="periodo" required>
+                            <option value="">Selecione...</option>
+                            <option value="Manhã">Manhã</option>
+                            <option value="Tarde">Tarde</option>
+                            <option value="Noite">Noite</option>
+                        </select>
+                    </div>
+                    <div class="form-campo">
+                        <label for="rua">Rua e número</label>
+                        <input type="text" id="rua" placeholder="Rua, número" required>
+                    </div>
+                    <div class="form-campo">
+                        <label for="bairro">Bairro</label>
+                        <input type="text" id="bairro" placeholder="Seu bairro" required>
+                    </div>
+                    <div class="form-campo">
+                        <label for="cidade">Cidade</label>
+                        <input type="text" id="cidade" placeholder="Sua cidade" required>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-whatsapp">
+                Enviar pelo WhatsApp
+            </button>
+
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Autônomo<span>Pro</span></a>
+                <p>Serviços de qualidade para o seu lar e negócio.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="index.html#servicos">Serviços</a></li>
+                    <li><a href="index.html#sobre">Sobre</a></li>
+                    <li><a href="index.html#depoimentos">Depoimentos</a></li>
+                    <li><a href="agendamento.html">Agendar</a></li>
+                </ul>
+            </div>
+            <div class="footer-contato">
+                <h4>Contato</h4>
+                <ul>
+                    <li><a href="https://wa.me/55SEUNUMERO" target="_blank">WhatsApp</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AutônomoPro. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="agendamento.js"></script>
+</body>
+</html>
