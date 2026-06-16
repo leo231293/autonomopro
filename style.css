@@ -215,6 +215,9 @@ a {
     border: 1px solid rgba(200,169,110,0.12);
     border-radius: 4px;
     transition: border-color 0.3s, transform 0.3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
 }
 .servico-card:hover {
     border-color: var(--gold);
@@ -229,11 +232,15 @@ a {
     font-weight: 600;
     color: var(--gold-light);
     margin-bottom: 0.5rem;
+    min-height: 2.4rem;
+    display: flex;
+    align-items: center;
 }
 .servico-card p {
     font-size: 0.85rem;
     color: var(--gold);
     line-height: 1.7;
+    flex-grow: 1;
 }
 
 /* ─── SOBRE ─── */
@@ -608,20 +615,21 @@ a {
 }
 .servico-hero-content { max-width: 620px; }
 .breadcrumb {
-    display: inline-block;
-    font-size: 0.78rem;
-    color: var(--gold);
-    margin-bottom: 1.5rem;
-    transition: color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--dark);
+    background: var(--gold);
+    margin-bottom: 2rem;
+    padding: 0.85rem 1.6rem;
+    border-radius: 4px;
+    transition: opacity 0.2s, transform 0.2s;
 }
-.breadcrumb:hover { color: var(--gold-light); }
-.servico-hero-title {
-    font-size: clamp(2.5rem, 5vw, 4rem);
-    font-weight: 700;
-    color: var(--gold-light);
-    line-height: 1.1;
-    margin-bottom: 1rem;
-    letter-spacing: -0.02em;
+.breadcrumb:hover {
+    opacity: 0.85;
+    transform: translateX(-3px);
 }
 .servico-hero-desc {
     font-size: 1rem;
@@ -680,9 +688,10 @@ a {
     display: inline-block;
 }
 .servico-card-link {
-    display: block;
+    display: flex;
     text-decoration: none;
     color: inherit;
+    height: 100%;
 }
 
 /* ─── FEEDBACK ─── */

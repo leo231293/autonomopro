@@ -71,3 +71,13 @@ faqItems.forEach((item) => {
     if (!aberto) item.classList.add("aberto");
   });
 });
+
+// ─── CONTADOR WHATSAPP ───
+const whatsLinks = document.querySelectorAll('a[href*="wa.me"]');
+
+whatsLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        const contagem = parseInt(localStorage.getItem('whats_cliques') || '0');
+        localStorage.setItem('whats_cliques', contagem + 1);
+    });
+});
